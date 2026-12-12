@@ -1,0 +1,15 @@
+services:
+  voip-auditor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: voip-pcap-auditor
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./pcaps:/app/pcaps:ro
+      - ./relatorios:/app/relatorios
+    environment:
+      - STREAMLIT_SERVER_MAX_UPLOAD_SIZE=500
+      - STREAMLIT_BROWSER_GATHER_USAGE_STATS=false
+    restart: unless-stopped

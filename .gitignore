@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Capturas e relatórios gerados localmente (evita vazar tráfego VoIP/PII)
+pcaps/*.pcap
+pcaps/*.pcapng
+*.pcap
+*.pcapng
+relatorios/*.md
+relatorios/*.html
+relatorios/*.json
+
+# Ambiente / IDE
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

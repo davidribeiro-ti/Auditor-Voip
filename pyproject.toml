@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voip-pcap-auditor"
+version = "1.0.0"
+description = "Auditoria técnica de sinalização SIP, correlação SDP/RTP e qualidade de voz (MOS) a partir de arquivos PCAP/PCAPNG via tshark."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.35.0",
+    "pandas>=2.1.0",
+    "rich>=13.7.0",
+]
+
+[project.scripts]
+voip-audit = "voip_auditor.cli:main"
+voip-auditor = "voip_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
