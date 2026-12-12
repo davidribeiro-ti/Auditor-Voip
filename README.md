@@ -2,6 +2,8 @@
 
 Ferramenta de auditoria técnica para arquivos de captura de rede (`.pcap` e `.pcapng`) voltada a engenheiros de Telecom, NOC e VoIP. Utiliza o motor nativo **`tshark`** para correlacionar sinalização **SIP**, atributos **SDP** e mídia **RTP**, oferecendo uma CLI ergonômica (`voip-audit`) e um painel web interativo em **Streamlit**.
 
+![Painel Web - VoIP PCAP Auditor](docs/images/painel-web.png)
+
 ---
 
 ## Estrutura do Repositório
@@ -12,6 +14,7 @@ Ferramenta de auditoria técnica para arquivos de captura de rede (`.pcap` e `.p
 ├── requirements.txt             # Dependências Python (streamlit, pandas, rich)
 ├── Dockerfile                   # Imagem Linux pronta com Python 3.11 + tshark
 ├── docker-compose.yml           # Deploy rápido (web + volumes pcaps/relatorios)
+├── docs/images/                 # Capturas de tela da documentação
 ├── pcaps/                       # Coloque aqui suas capturas .pcap / .pcapng
 ├── relatorios/                  # Destino automático para relatórios exportados
 ├── src/
